@@ -13,7 +13,7 @@
     "time": 865,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 833,
+    "timeMonth": 829,
     "timeYear": 865,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 231,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 216,
+    "timeMonth": 212,
     "timeYear": 231,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 938,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 973,
+    "timeMonth": 959,
     "timeYear": 938,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 557,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 604,
+    "timeMonth": 597,
     "timeYear": 557,
     "dailyMinutesDown": {}
   },
@@ -77,15 +77,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sevenn-front-sevenn-automation-worker.0bio7m.easypanel.host.ico",
     "slug": "worker-automacoes",
     "status": "up",
-    "uptime": "99.24%",
+    "uptime": "99.25%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.24%",
+    "uptimeYear": "99.25%",
     "time": 1054,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 2299,
+    "timeMonth": 2478,
     "timeYear": 1054,
     "dailyMinutesDown": {
       "2026-09-27": 176,
@@ -107,7 +107,7 @@
     "time": 938,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 1767,
+    "timeMonth": 1889,
     "timeYear": 938,
     "dailyMinutesDown": {
       "2026-09-27": 171,
@@ -129,7 +129,7 @@
     "time": 716,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 1049,
+    "timeMonth": 1093,
     "timeYear": 716,
     "dailyMinutesDown": {
       "2026-09-27": 166,
@@ -151,7 +151,7 @@
     "time": 470,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 479,
+    "timeMonth": 478,
     "timeYear": 470,
     "dailyMinutesDown": {}
   }
